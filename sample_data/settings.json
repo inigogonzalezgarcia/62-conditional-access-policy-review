@@ -1,0 +1,16 @@
+{
+  "organisation": "Adatum Insurance",
+  "review": "2026-11-24 09:00:00",
+  "days": 30,
+  "report_only_days": 30,
+  "disabled_days": 90,
+  "exclusion_max": 10,
+  "stale_days": 90,
+  "wide_prefix": 16,
+  "previous_score": 89.6,
+  "owners": {
+    "identity": "Irene Molina (Identity)",
+    "security": "Raúl Ortega (Security)",
+    "messaging": "Clara Sanz (Messaging)"
+  }
+}

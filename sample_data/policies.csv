@@ -1,0 +1,8 @@
+Policy,State,IncludeUsers,ExcludeUsers,IncludeApps,ExcludeApps,ClientApps,IncludeLocations,ExcludeLocations,Grant,Operator,AuthStrength,Created,Modified
+CA001 Require MFA for all users,enabled,All,group:CA-Exclude-MFA;Guests;bg-01@adatum-insurance.example,All,,all,,Madrid office,mfa,OR,,2025-02-11,2026-06-02
+CA002 Block legacy authentication,enabledForReportingButNotEnforced,All,bg-01@adatum-insurance.example;bg-02@adatum-insurance.example,All,,exchangeActiveSync;other,,,block,OR,,2026-08-20,2026-08-20
+CA003 Admins: phishing-resistant MFA,enabled,role:Global Administrator;role:Exchange Administrator;role:Security Administrator,bg-01@adatum-insurance.example;bg-02@adatum-insurance.example,All,,all,,,,OR,Phishing-resistant MFA,2025-02-11,2026-09-14
+CA004 Compliant device for Office 365,enabled,All,Guests;bg-01@adatum-insurance.example;bg-02@adatum-insurance.example,Office365,,browser;mobileAppsAndDesktopClients,,,compliantDevice;domainJoinedDevice,OR,,2025-03-03,2026-05-19
+CA005 Guests: require MFA,disabled,Guests,,All,,all,,,mfa,OR,,2025-06-30,2026-03-10
+CA006 Block sign-ins outside allowed countries,enabled,All,Guests;bg-01@adatum-insurance.example;bg-02@adatum-insurance.example,All,,all,All,Allowed countries,block,OR,,2025-02-11,2026-04-02
+CA007 Sales app: compliant device (pilot),enabled,group:Pilot-Sales-App,,Sales app,,all,,,compliantDevice,OR,,2026-10-01,2026-10-01

@@ -1,0 +1,16 @@
+Group,Member
+CA-Exclude-MFA,svc-scanner@adatum-insurance.example
+CA-Exclude-MFA,svc-crm-sync@adatum-insurance.example
+CA-Exclude-MFA,marta.solis@adatum-insurance.example
+CA-Exclude-MFA,andres.prieto@adatum-insurance.example
+CA-Exclude-MFA,rocio.blanco@adatum-insurance.example
+CA-Exclude-MFA,tomas.herrero@adatum-insurance.example
+CA-Exclude-MFA,board.travel1@adatum-insurance.example
+CA-Exclude-MFA,board.travel2@adatum-insurance.example
+CA-Exclude-MFA,kiosk-recepcion@adatum-insurance.example
+CA-Exclude-MFA,kiosk-sala1@adatum-insurance.example
+CA-Exclude-MFA,kiosk-sala2@adatum-insurance.example
+CA-Exclude-MFA,meeting-display@adatum-insurance.example
+CA-Exclude-MFA,paula.torres@adatum-insurance.example
+CA-Exclude-MFA,daniel.dominguez@adatum-insurance.example
+Pilot-Sales-App,

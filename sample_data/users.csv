@@ -1,0 +1,49 @@
+User,Type,Enabled,Roles,LastSignIn,BreakGlass
+lucia.garcia@adatum-insurance.example,Member,yes,Global Administrator,2026-11-23 14:00:08,no
+mateo.lopez@adatum-insurance.example,Member,yes,Exchange Administrator,2026-11-23 12:54:09,no
+sofia.martin@adatum-insurance.example,Member,yes,,2026-11-23 16:31:21,no
+hugo.sanchez@adatum-insurance.example,Member,yes,,2026-11-23 17:35:08,no
+martina.romero@adatum-insurance.example,Member,yes,,2026-11-23 13:28:40,no
+leo.navarro@adatum-insurance.example,Member,yes,,2026-11-23 14:14:23,no
+paula.torres@adatum-insurance.example,Member,yes,,2026-11-23 11:45:00,no
+daniel.dominguez@adatum-insurance.example,Member,yes,,2026-11-23 12:46:40,no
+julia.vazquez@adatum-insurance.example,Member,yes,,2026-11-23 18:10:14,no
+alvaro.ramos@adatum-insurance.example,Member,yes,,2026-11-23 09:47:47,no
+carmen.gil@adatum-insurance.example,Member,yes,,2026-11-23 10:38:14,no
+pablo.serrano@adatum-insurance.example,Member,yes,,2026-11-23 11:04:18,no
+irene.molina@adatum-insurance.example,Member,yes,,2026-11-23 17:12:55,no
+diego.morales@adatum-insurance.example,Member,yes,,2026-11-23 14:59:16,no
+noa.ortega@adatum-insurance.example,Member,yes,,2026-11-23 10:58:49,no
+adrian.delgado@adatum-insurance.example,Member,yes,,2026-11-23 13:07:23,no
+elena.castro@adatum-insurance.example,Member,yes,,2026-11-23 18:35:55,no
+marcos.ortiz@adatum-insurance.example,Member,yes,,2026-11-23 14:58:17,no
+sara.rubio@adatum-insurance.example,Member,yes,,2026-11-23 10:14:05,no
+javier.marin@adatum-insurance.example,Member,yes,,2026-11-23 18:30:55,no
+laura.sanz@adatum-insurance.example,Member,yes,,2026-11-23 17:25:04,no
+ruben.nunez@adatum-insurance.example,Member,yes,,2026-11-23 08:28:40,no
+alba.iglesias@adatum-insurance.example,Member,yes,,2026-11-21 09:15:00,no
+ivan.medina@adatum-insurance.example,Member,yes,,2026-11-23 18:22:04,no
+clara.garrido@adatum-insurance.example,Member,yes,,2026-11-23 13:54:14,no
+sergio.cortes@adatum-insurance.example,Member,yes,,2026-11-23 11:00:39,no
+nerea.castillo@adatum-insurance.example,Member,yes,,2026-11-23 17:22:08,no
+raul.santos@adatum-insurance.example,Member,yes,,2026-11-23 14:38:37,no
+eva.lozano@adatum-insurance.example,Member,yes,,2026-11-23 13:56:09,no
+oscar.guerrero@adatum-insurance.example,Member,yes,,2026-11-23 08:39:20,no
+marta.solis@adatum-insurance.example,Member,yes,Helpdesk Administrator,2026-11-23 16:22:22,no
+svc-scanner@adatum-insurance.example,Member,yes,,2026-11-23 07:05:00,no
+svc-crm-sync@adatum-insurance.example,Member,yes,,2026-11-23 06:30:00,no
+bg-01@adatum-insurance.example,Member,yes,Global Administrator,,yes
+bg-02@adatum-insurance.example,Member,yes,Global Administrator,2026-11-14 11:42:00,yes
+andres.prieto@adatum-insurance.example,Member,no,,2026-07-15,no
+rocio.blanco@adatum-insurance.example,Member,no,,2026-07-15,no
+tomas.herrero@adatum-insurance.example,Member,no,,2026-07-15,no
+board.travel1@adatum-insurance.example,Member,yes,,2026-05-08,no
+board.travel2@adatum-insurance.example,Member,yes,,2026-05-08,no
+kiosk-recepcion@adatum-insurance.example,Member,yes,,2026-11-23 08:02:00,no
+kiosk-sala1@adatum-insurance.example,Member,yes,,2026-11-23 08:02:00,no
+kiosk-sala2@adatum-insurance.example,Member,yes,,,no
+meeting-display@adatum-insurance.example,Member,yes,,,no
+ana.perez_partner.example#EXT#@adatum-insurance.example,Guest,yes,,2026-11-19 11:50:00,no
+luis.mora_broker.example#EXT#@adatum-insurance.example,Guest,yes,,2026-11-19 15:34:00,no
+eva.ruiz_audit.example#EXT#@adatum-insurance.example,Guest,yes,,2026-11-19 10:21:00,no
+tom.reed_vendor.example#EXT#@adatum-insurance.example,Guest,yes,,2026-11-19 13:18:00,no
